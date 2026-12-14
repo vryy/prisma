@@ -297,11 +297,11 @@ public:
         return( Area() );
     }
 
-    bool IsInside( const LocalCoordinatesArrayType& rPoint, const ValueType zero ) const override
+    bool IsInside( const LocalCoordinatesArrayType& rPoint, const ValueType tol ) const override
     {
-        if( ( rPoint[0] >= (0.0-zero) ) && ( rPoint[0] <= 1.0 + zero ) )
-            if( ( rPoint[1] >= 0.0-zero ) && (rPoint[1] <= 1.0 + zero ) )
-                if(((1.0-(rPoint[0] + rPoint[1])) >= 0.0-zero) &&  ((1.0-(rPoint[0] + rPoint[1])) <= 1.0 + zero))
+        if( ( rPoint[0] >= (0.0-tol) ) && ( rPoint[0] <= 1.0 + tol ) )
+            if( ( rPoint[1] >= 0.0-tol ) && (rPoint[1] <= 1.0 + tol ) )
+                if(((1.0-(rPoint[0] + rPoint[1])) >= 0.0-tol) &&  ((1.0-(rPoint[0] + rPoint[1])) <= 1.0 + tol))
                     return true;
 
         return false;

@@ -9,7 +9,6 @@
 #if !defined(KRATOS_QUADRILATERAL_2D_8_H_INCLUDED )
 #define  KRATOS_QUADRILATERAL_2D_8_H_INCLUDED
 
-
 // System includes
 
 // External includes

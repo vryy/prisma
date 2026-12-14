@@ -15,8 +15,6 @@
 //                   Josep Maria Carbonell
 //
 
-
-
 #if !defined(KRATOS_GEOMETRY_H_INCLUDED )
 #define  KRATOS_GEOMETRY_H_INCLUDED
 

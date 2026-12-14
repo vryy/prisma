@@ -14,7 +14,6 @@
 //                   Josep Maria Carbonell
 //
 
-
 #if !defined(KRATOS_QUADRILATERAL_2D_9_H_INCLUDED )
 #define  KRATOS_QUADRILATERAL_2D_9_H_INCLUDED
 

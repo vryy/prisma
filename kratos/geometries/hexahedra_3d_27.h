@@ -14,8 +14,6 @@
 //                   Josep Maria Carbonell
 //
 
-
-
 #if !defined(KRATOS_HEXAHEDRA_3D_27_H_INCLUDED )
 #define  KRATOS_HEXAHEDRA_3D_27_H_INCLUDED
 
