@@ -14,7 +14,6 @@
 #if !defined(KRATOS_RESIDUAL_BASED_ELIMINATION_BUILDER_AND_SLIP )
 #define  KRATOS_RESIDUAL_BASED_ELIMINATION_BUILDER_AND_SLIP
 
-
 /* System includes */
 #include <set>
 

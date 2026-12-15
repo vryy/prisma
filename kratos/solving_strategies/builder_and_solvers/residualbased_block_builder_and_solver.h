@@ -9,10 +9,9 @@
 //
 //  Main authors:    Riccardo Rossi
 //
-//
+
 #if !defined(KRATOS_RESIDUAL_BASED_BLOCK_BUILDER_AND_SOLVER )
 #define  KRATOS_RESIDUAL_BASED_BLOCK_BUILDER_AND_SOLVER
-
 
 /* System includes */
 #include <iostream>

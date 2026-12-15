@@ -9,10 +9,9 @@
 //
 //  Main authors:    Riccardo Rossi
 //
-//
+
 #if !defined(KRATOS_PARALLEL_RESIDUAL_BASED_ELIMINATION_BUILDER_AND_SOLVER_DEACTIVATION )
 #define  KRATOS_PARALLEL_RESIDUAL_BASED_ELIMINATION_BUILDER_AND_SOLVER_DEACTIVATION
-
 
 /* System includes */
 #include <set>

@@ -9,10 +9,9 @@
 //
 //  Main authors:    Riccardo Rossi
 //
-//
+
 #if !defined(KRATOS_RESIDUAL_BASED_ELIMINATION_BUILDER_AND_SOLVERCOMPONENTWISE )
 #define  KRATOS_RESIDUAL_BASED_ELIMINATION_BUILDER_AND_SOLVERCOMPONENTWISE
-
 
 /* System includes */
 #ifdef _OPENMP

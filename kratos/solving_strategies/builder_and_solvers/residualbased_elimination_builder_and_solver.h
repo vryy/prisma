@@ -14,7 +14,6 @@
 #if !defined(KRATOS_RESIDUAL_BASED_ELIMINATION_BUILDER_AND_SOLVER )
 #define  KRATOS_RESIDUAL_BASED_ELIMINATION_BUILDER_AND_SOLVER
 
-
 /* System includes */
 #ifdef _OPENMP
 #include <omp.h>
