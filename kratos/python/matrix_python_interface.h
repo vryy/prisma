@@ -332,6 +332,17 @@ public:
             KRATOS_ERROR << "Invalid dir " << dir;
     }
 
+    static TMatrixType extract_column_from_range(TMatrixType const& container, std::size_t col_start, std::size_t col_end)
+    {
+        TMatrixType result(container.size1(), col_end - col_start);
+
+        std::size_t j = 0;
+        for (std::size_t i = col_start; i < col_end; ++i, ++j)
+            noalias(column(result, j)) = column(container, i);
+
+        return result;
+    }
+
     static class_<TMatrixType> CreateInterface(std::string const& Name)
     {
         return class_<TMatrixType>(Name.c_str())
@@ -346,6 +357,7 @@ public:
                .def("FromDoubleList", &create_from_double_list)
                .def("FromList", &create_from_list)
                .def("ConcatenateFromList", &concatenate_from_list)
+               .def("ExtractColumnFromRange", &extract_column_from_range)
                .def(self_ns::str(self))
                ;
     }
